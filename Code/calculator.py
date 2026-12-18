@@ -17,12 +17,12 @@ sixty = 61.22
 #input error string
 input_error = "Sorry. I don't Understand. Please input a valid value"
 
-Get_Ring_Teeth(s, p):
+def Get_Ring_Teeth(s, p):
     #gets you the ring gear teeth number; based on S + 2P;
     r = s + (2 * p)
     return r
 
-Get_gear_Size(t):
+def Get_gear_Size(t):
     if t == 12:
         d = twelve
     elif t == 24:
@@ -35,11 +35,11 @@ Get_gear_Size(t):
 
     return d
 
-Get_Ring_Size(s, p):
+def Get_Ring_Size(s, p):
     d = s + (2 * p)
     return d
 
-Ring_Gear_Math():
+def Ring_Gear_Math():
     #getting required ring_teeth
     planet_teeth = input("How many teeth for your planetary gears? (12, 24, 36, 60)")
     print("")
@@ -54,7 +54,7 @@ Ring_Gear_Math():
     print(f"your ring gear needs to have {ring_teeth} number of teeth and a pitch diameter of {ring_diameter} mm")
 
 
-Main():
+def Main():
     print("Alrighty then! How can I help you?")
     print("Do you want to:")
     print("   - get ring gear values? (ring)")
@@ -62,12 +62,15 @@ Main():
     mode = input("")
     if mode.lower() = "ring":
         Ring_Gear_Math
+    else:
+        print(input_error)
+        
 while True:
     print("Welcome to my calculator")
     script_start = input("Would you like to proceed? (y/n)")
     if script_start.lower() == "y":
         Main()
-    elif script_start.lower() == "n":
-        exit()
+   # elif script_start.lower() == "n":
+    #    exit()
     else:
         print(input_error)
