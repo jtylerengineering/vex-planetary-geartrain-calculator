@@ -16,6 +16,8 @@ sixty = 61.22
 
 #input error string
 input_error = "Sorry. I don't Understand. Please input a valid value"
+#input string
+input_string = "User: "
 
 def Get_Ring_Teeth(s, p):
     #gets you the ring gear teeth number; based on S + 2P;
@@ -26,12 +28,13 @@ def Get_gear_Size(t):
     if t == 12:
         d = twelve
     elif t == 24:
+        d = twenty_four
     elif t == 36:
         d = thirt_six
     elif t == 60:
         d = sixty
-    else:
-        d = input_error
+    #else:
+        #d = input_error
 
     return d
 
@@ -41,9 +44,11 @@ def Get_Ring_Size(s, p):
 
 def Ring_Gear_Math():
     #getting required ring_teeth
-    planet_teeth = input("How many teeth for your planetary gears? (12, 24, 36, 60)")
+    print("How many teeth for your planetary gears? (12, 24, 36, 60)")
+    planet_teeth = input(input_string)
     print("")
-    sun_teeth = input("How many teeth for your sun gear? (12, 24, 36, 60)")
+    print("How many teeth for your sun gear? (12, 24, 36, 60)")
+    sun_teeth = input(input_string)
     print("")
     ring_teeth = Get_Ring_Teeth(sun_teeth, planet_teeth)
 
@@ -60,11 +65,11 @@ def Main():
     print("   - get ring gear values? (ring)")
     print("   - get carrier values? (carrier)")
     mode = input("")
-    if mode.lower() = "ring":
-        Ring_Gear_Math
+    if mode.lower() == "ring":
+        Ring_Gear_Math()
     else:
         print(input_error)
-        
+
 while True:
     print("Welcome to my calculator")
     script_start = input("Would you like to proceed? (y/n)")
