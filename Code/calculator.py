@@ -1,4 +1,5 @@
 import math
+import webbrowser
 
 #teeth number vars for getting ring teeth
 planet_number = None
@@ -136,23 +137,60 @@ def Ratio_Math():
         return None
     
     print(f"Your current drivetrain has a ratio of {gear_ratio}")
-    print("--------------------------------------------------------------")
+    print("--------------------------------------------------------------------------------------------------------")
     print("")
     return gear_ratio
 
+def Get_Carrier_Radius(s, p):
+    r = (s/2) + (p/2)
+    return r
+
+def Carrier_Math():
+    #needed local vars
+    sun_diameter = None
+    planet_diameter = None
+    #begin function
+    print("Alrighty then!")
+    #print("How many planets will you have? (2-4)")
+    #planet_number = input(input_string)
+    #print("")
+    print("what is your planet gears' tooth count?(12, 24, 36, 60)")
+    planet_teeth = input(input_string)
+    print("")
+    print("what is your sun gear's tooth count?(12, 24, 36, 60)")
+    sun_teeth = input(input_string)
+    print("")
+    #get the diameters for the gears
+    planet_diameter = Get_gear_Size(planet_teeth)
+    sun_diameter = Get_gear_Size(sun_teeth)
+    #get the radius for each spoke of the carrier; currently assuming 2 planets to simplify the math
+    radius = Get_Carrier_Radius(int(sun_diameter), int(planet_diameter))
+    #display result
+    print(f"the radius from the center to the shaft of you planet gears is {radius}")
+
+def Access_Repo():
+    webbrowser.open("https://github.com/jtylerengineering/vex-planetary-geartrain-calculator", new=2, autoraise=True)
 
 def Main():
     print("Alrighty then! How can I help you?")
     print("Do you want to:")
     print("   - get ring gear values? (ring)")
     print("   - get carrier values? (carrier)")
-    print(".  - get gear ratio? (ratio)")
+    print("   - get gear ratio? (ratio)")
+    print("   - visit the repo (repo)")
+    print("")
     mode = input(input_string)
 
     if mode.lower() == "ring":
         Ring_Gear_Math()
     elif mode.lower() == "ratio":
         Ratio_Math()
+    elif mode.lower == "carrier":
+        Carrier_Math()
+    elif mode.lower() == "repo":
+        Access_Repo()
+    else:
+        print(input_error)
     
 
 
