@@ -8,3 +8,5 @@ This is a little calculator for planetary geartrains made in python. This was ma
 ## Requirements
 1. a computer
 2. the program
+
+## Using the program
