@@ -29,8 +29,8 @@ The first thing you'll need to do is download and install the program from the r
 - [x] Add ratio calculations
 - [x] Add radius calculations
 - [ ] Add executable to the repository 
-    - [ ] install pyinstaller on my laptop
-    - [ ] create executable
-    - [ ] upload and commit
+    - [x] install pyinstaller on my laptop
+    - [x] create executable
+    - [x] upload and commit
 - [ ] Ship to Phantom
 - [ ] Update for more efficient code (well down the line)
