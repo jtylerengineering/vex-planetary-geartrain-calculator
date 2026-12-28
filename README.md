@@ -1,7 +1,7 @@
 # vex planetary geartrain calculator
 ## Description
 
-This is a little calculator for planetary geartrains made in python. This was made for Hackclub Phantom as well as a thought experiment for a different project. 
+This is a little calculator for planetary geartrains made in python. This was made for Hackclub Phantom as well as a thought experiment for a different project. All through your terminal.
 
 ### Features
 This calculator allows the user to:
@@ -27,6 +27,10 @@ The first thing you'll need to do is download and install the program from the r
 
 Open your File explorer and navigate to your executable. Double-click or right click and select 'open'. A terminal session should load.
 
+> [!IMPORTANT]
+> MacOS will need some extra work. Please read through the disclamer in the executables folder.
+
+
 ### Step 3: Using the features
 
 Now you can utilize the features mentioned in the description. Just follow the prompts and have fun.
@@ -35,7 +39,7 @@ Now you can utilize the features mentioned in the description. Just follow the p
 - [x] Add ring gear calculations
 - [x] Add ratio calculations
 - [x] Add radius calculations
-- [ ] Add executable to the repository 
+- [x] Add executable to the repository 
     - [x] install pyinstaller on my laptop
     - [x] create executable
     - [x] upload and commit
