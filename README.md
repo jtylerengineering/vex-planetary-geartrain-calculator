@@ -18,11 +18,18 @@ This calculator allows the user to:
 
 ## Using the program
 ### Step 1: Download the executible
-The first thing you'll need to do is download and install the program from the repository.
+
+![alt text](<Screenshots/Screenshot 2026-12-28 at 3.25.59 PM.png>)
+
+The first thing you'll need to do is download and install the program from the repository. There are currently two versions in the 'executables' folder. A Windows compatable file, and a Macos compatable file. Please dowload your repective file.
+
 ### Step 2: Opening the program
+
+Open your File explorer and navigate to your executable. Double-click or right click and select 'open'. A terminal session should load.
 
 ### Step 3: Using the features
 
+Now you can utilize the features mentioned in the description. Just follow the prompts and have fun.
 
 ## Going forward
 - [x] Add ring gear calculations
