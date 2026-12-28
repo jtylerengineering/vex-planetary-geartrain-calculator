@@ -19,7 +19,8 @@ This calculator allows the user to:
 ## Using the program
 ### Step 1: Download the executible
 
-![alt text](<Screenshots/Screenshot 2026-12-28 at 3.25.59 PM.png>)
+<img width="1026" height="576" alt="Screenshot 2026-12-28 at 3 25 59 PM" src="https://github.com/user-attachments/assets/680ea03a-ee65-402b-a6b2-b71e5d56dc47" />
+
 
 The first thing you'll need to do is download and install the program from the repository. There are currently two versions in the 'executables' folder. A Windows compatable file, and a Macos compatable file. Please dowload your repective file.
 
